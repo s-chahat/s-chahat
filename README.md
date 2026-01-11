@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi 👋, I'm **Chahat Saini**
 
-<!--
-**s-chahat/s-chahat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Frontend Developer | Web Development Enthusiast**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+* 🌱 Fresher **Frontend Developer** passionate about Web Development
+* ⚛️ Currently learning **React.js** and modern frontend technologies
+* 💻 Interested in building **responsive & user-friendly web applications**
+* 🛠️ Love turning **ideas into real-world web projects**
+
+📫 How to reach me: **s.chahat.2357@gmail.com**
+
+---
+
+## 🧠 Skills
+
+**Frontend:**
+
+* HTML5
+* CSS3
+* JavaScript (ES6+)
+* React.js *(Learning)*
+
+**Tools & Platforms:**
+
+* Git & GitHub
+* VS Code
+* Browser DevTools
+
+**Currently Learning:**
+
+* React Components & Hooks
+* Responsive Web Design
+* Basic Backend Concepts *(MERN – beginner level)*
+
+---
+
+## 📌 Projects
+
+🔹 **Frontend Web Projects (HTML, CSS, JavaScript)**
+
+> Simple and responsive websites to practice UI design & layouts
+
+🔹 **React Practice Projects (In Progress)**
+
+> Small React apps to understand components, props & state
+
+
+
+---
+
+## 📊 GitHub Status
+
+![GitHub Status](https://github-readme-stats.vercel.app/api?username=s-chahat\&show_icons=true\&theme=default)
+
+---
+
+## 🤝 Connect With Me
+
+🔗 **GitHub:** https://github.com/s-chahat
+🔗 **LinkedIn:** https://www.linkedin.com/in/saini-chahat
+
+---
+
