@@ -1,59 +1,76 @@
 # Hi 👋, I'm **Chahat Saini**
 
-🚀 **Frontend Developer | Web Development Enthusiast**
+🚀 Aspiring Generative AI Engineer | AI Enthusiast
+
+### 👨‍💻 About Me
+
+🌱 Fresher passionate about **Generative AI and Large Language Models (LLMs)**
+🤖 Exploring how AI can be used to build intelligent applications like chatbots and RAG systems
+🧠 Interested in **semantic search, vector databases, and AI-driven solutions**
+🛠️ Love experimenting with AI tools and turning ideas into real-world projects
+📫 Reach me at: **[s.chahat.2357@gmail.com](mailto:s.chahat.2357@gmail.com)**
 
 ---
 
-## 👨‍💻 About Me
+### 🧠 Skills
 
-* 🌱 Fresher **Frontend Developer** passionate about Web Development
-* ⚛️ Currently learning **React.js** and modern frontend technologies
-* 💻 Interested in building **responsive & user-friendly web applications**
-* 🛠️ Love turning **ideas into real-world web projects**
+**Generative AI & AI Concepts:**
 
-📫 How to reach me: **s.chahat.2357@gmail.com**
+* Large Language Models (LLMs)
+* Retrieval-Augmented Generation (RAG)
+* Vector Databases & Embeddings
+* Prompt Engineering
 
----
+**Frameworks & Tools:**
 
-## 🧠 Skills
+* LangChain (Learning)
+* Ollama (Local LLM Inference)
+* Hugging Face (Basics)
 
-**Frontend:**
-
-* HTML5
-* CSS3
-* JavaScript (ES6+)
-* React.js *(Learning)*
+**Programming:**
+* Python
+* C++ (Core Project Implementation)
+* JavaScript (Basic)
 
 **Tools & Platforms:**
 
 * Git & GitHub
 * VS Code
-* Browser DevTools
-
-**Currently Learning:**
-
-* React Components & Hooks
-* Responsive Web Design
-* Basic Backend Concepts *(MERN – beginner level)*
 
 ---
 
-## 📌 Projects
+### 📚 Currently Learning
 
-🔹 **Frontend Web Projects (HTML, CSS, JavaScript)**
-
-> Simple and responsive websites to practice UI design & layouts
-
-🔹 **React Practice Projects (In Progress)**
-
-> Small React apps to understand components, props & state
-
-
-
-## 🤝 Connect With Me
-
-🔗 **GitHub:** https://github.com/s-chahat
-🔗 **LinkedIn:** https://www.linkedin.com/in/saini-chahat
+* LangChain & LLM Application Development
+* RAG Pipelines & Vector Search Optimization
+* Embedding Models & Similarity Search
+* AI System Design Fundamentals
 
 ---
+
+### 📌 Projects
+
+🔹 **Vector Database System (C++ Based)**
+Built a vector search engine implementing **HNSW, KD-Tree, and Brute Force algorithms**, along with a RAG pipeline using local LLMs
+
+🔹 **Generative AI Experiments**
+Working on small projects involving **LLM integration, embeddings, and semantic search**
+
+---
+
+### 🎯 Career Objective
+
+To start my career in **Generative AI / AI Engineering**, contributing to the development of intelligent systems using LLMs, RAG, and modern AI frameworks.
+
+---
+
+### 🤝 Connect With Me
+
+🔗 GitHub: [https://github.com/s-chahat](https://github.com/s-chahat)
+🔗 LinkedIn: [https://www.linkedin.com/in/saini-chahat](https://www.linkedin.com/in/saini-chahat)
+
+---
+
+
+
 
