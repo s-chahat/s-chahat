@@ -50,14 +50,6 @@
 
 
 
----
-
-## 📊 GitHub Status
-
-![GitHub Status](https://github-readme-stats.vercel.app/api?username=s-chahat\&show_icons=true\&theme=default)
-
----
-
 ## 🤝 Connect With Me
 
 🔗 **GitHub:** https://github.com/s-chahat
